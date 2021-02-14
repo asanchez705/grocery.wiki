@@ -2,6 +2,8 @@
 
 | ID | Requirement | Priority | Comment |
 | --- | --- | --- | --- |
-|1|Shop for groceries | High | None |
-|2|Checkout when done | High | None|
-|3|Redeem coupons | Low | |
+|1|A user should be able to shop for groceries | High | None |
+|2|A user should be able to checkout when done | High | None|
+|3|A user should be able to redeem coupons | Low | |
+|4|A user should be able to remove items from cart | High | |
+|5|A user should be able to pay for their groceries | High | |
