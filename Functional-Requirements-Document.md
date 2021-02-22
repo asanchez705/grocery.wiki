@@ -10,8 +10,8 @@
 |6|A user should be able to find items | High | |
 |7|A user should be able to put items in cart | High | |
 |8|A user should be able to check off shopping list | High | |
-|9|A user should be able to check mental list | High | |
-|10|A user should be able to check off mental list | High | |
+|9|A user should be able to check mental list | Low | |
+|10|A user should be able to check off mental list | Low | |
 |11|A user should be able to pay with cash | High | |
 |12|A user should be able to pay with credit | High | |
 |13|A user should be able to pay with debit | High | |
