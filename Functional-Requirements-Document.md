@@ -16,6 +16,7 @@
 |12|A user should be able to pay with credit | High | |
 |13|A user should be able to pay with debit | High | |
 |14|A user should be able to change the quantities of the items | High | |
-|15|A user should be able to cart bag groceries | High | |
-|16|A user should be able to bag groceries | High | |
-|17|A user should be able to verify shoppers age | High | |
+|15|A user should be able to verify shoppers age | High | |
+|16|A user should be able to login to app | High | |
+|17|A user should be able to have a username| High | |
+|18|A user should be able to have a password | High | |
